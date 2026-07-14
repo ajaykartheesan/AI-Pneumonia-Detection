@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Patient Dashboard</title>
+
+</head>
+
+<body>
+
+    <h1>AI Pneumonia Detection</h1>
+
+    <hr>
+
+    <form id="predictForm">
+
+        <label>Patient Name</label>
+
+        <br><br>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter Patient Name"
+            required
+        >
+
+        <br><br>
+
+        <label>Age</label>
+
+        <br><br>
+
+        <input
+            type="number"
+            id="age"
+            placeholder="Enter Age"
+            required
+        >
+
+        <br><br>
+
+        <label>Gender</label>
+
+        <br><br>
+
+        <select id="gender">
+
+            <option>Male</option>
+
+            <option>Female</option>
+
+        </select>
+
+        <br><br>
+
+        <label>Upload Chest X-ray</label>
+
+        <br><br>
+
+        <input
+            type="file"
+            id="image"
+            accept="image/*"
+            required
+        >
+
+        <br><br>
+
+        <button type="button" id="predictBtn">
+               Predict Pneumonia
+        </button>
+        
+
+    </form>
+
+    <script src="js/patient.js"></script>
+
+</body>
+
+</html>

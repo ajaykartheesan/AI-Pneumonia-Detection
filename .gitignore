@@ -1,0 +1,6 @@
+# Upload images
+backend/uploads/
+
+# Python cache
+__pycache__/
+*.pyc

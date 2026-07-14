@@ -1,0 +1,41 @@
+body{
+
+    background:#eef5ff;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.card{
+
+    border:none;
+
+    border-radius:20px;
+
+}
+
+.card-header{
+
+    border-radius:20px 20px 0 0 !important;
+
+}
+
+.form-control{
+
+    height:50px;
+
+}
+
+.form-select{
+
+    height:50px;
+
+}
+
+.btn{
+
+    height:50px;
+
+    font-size:18px;
+
+}
